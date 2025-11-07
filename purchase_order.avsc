@@ -1,0 +1,16 @@
+{
+  "type": "record",
+  "name": "Purchase",
+  "doc": "Customer purchase event with metadata",
+  "fields": [
+    {"name": "order_id", "type": "string"},
+    {"name": "customer_id", "type": "string"},
+    {"name": "item", "type": "string"},
+    {"name": "price", "type": "double"},
+    {"name": "quantity", "type": "int", "default": 1},
+    {"name": "currency", "type": "string", "default": "USD"},
+    {"name": "timestamp", "type": "long", "logicalType": "timestamp-millis"},
+    {"name": "tags", "type": {"type": "array", "items": "string"}, "default": []},
+    {"name": "is_gift", "type": "boolean", "default": false}
+  ]
+}
